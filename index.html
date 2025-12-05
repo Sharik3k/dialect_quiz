@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🖤 Діалектний Квіз 🧡</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <header>
+            <h1><span class="accent-text">Діалектний</span> Квіз</h1>
+            <p>Чи шариш ти за західний діалект?</p>
+        </header>
+
+        <div id="start-screen">
+            <div class="settings-container">
+                <div class="setting">
+                    <label for="difficulty">Складність:</label>
+                    <select id="difficulty">
+                        <option value="easy">Легка</option>
+                        <option value="medium" selected>Середня</option>
+                        <option value="hard">Важка</option>
+                    </select>
+                </div>
+                <div class="setting">
+                    <label for="num-questions">Кількість питань:</label>
+                    <select id="num-questions">
+                        <option value="10">10</option>
+                        <option value="15" selected>15</option>
+                        <option value="20">20</option>
+                        <option value="all">Всі</option>
+                    </select>
+                </div>
+            </div>
+            <button id="start-btn" class="restart-btn">Почати!</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
